@@ -26,6 +26,7 @@ Right now, I'm building **[Seonsu](https://github.com/raaidiqbal/Seonsu)**, a re
 | **Network Topology** · [Source code](https://github.com/raaidiqbal/Raaid-Network-Topology) · [Topology analysis](https://github.com/raaidiqbal/Raaid-Network-Topology/tree/main/NetworkTopology) | I used traceroute data to compare routing paths and round-trip times across regions. The portfolio also includes BGP, TCP, and DNS analyses. | Python, traceroute, Wireshark |
 | **DeviceBench** · [Source code](https://github.com/raaidiqbal/devicebench) · [CI runs](https://github.com/raaidiqbal/devicebench/actions/workflows/ci.yml) | An iOS diagnostics lab that runs repeatable tests in simulators, retries infrastructure failures, and saves test evidence. | Swift, Python, XCTest, GitHub Actions |
 | **Faultline** · [Source code](https://github.com/raaidiqbal/faultline-dbx) · [Console screenshot](https://github.com/raaidiqbal/faultline-dbx/blob/main/docs/faultline-dashboard.png) | A Databricks lab that tests whether a change-data pipeline produces the correct state when events arrive late, duplicated, or malformed. | Python, Databricks, Lakeflow, Delta Lake |
+| **PortProof** · [Source code](https://github.com/raaidiqbal/PortProof) · [Demo results](https://github.com/raaidiqbal/PortProof/blob/main/evidence/demo/summary.md) | A Linux network verification lab that uses fault injection and UDP probes to test Open vSwitch port recovery, with replayable packet evidence and 100-cycle regression testing. | Python, C++17, Linux, Open vSwitch |
 
 ## What I work with
 
